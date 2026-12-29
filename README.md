@@ -250,6 +250,3 @@ GitHub: https://github.com/jamuna-maurya
 
 ---
 
-## License
-
-This project is intended for educational and portfolio purposes.
